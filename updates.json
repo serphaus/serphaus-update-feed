@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-17T13:39:14Z",
- "last_checked": "2026-11-21T13:38:50Z",
+ "updated": "2026-12-01T13:46:09Z",
+ "last_checked": "2026-12-01T13:46:09Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -320,6 +320,89 @@
    },
    "status": "pending",
    "collected": "2026-11-17T13:39:14Z"
+  },
+  {
+   "id": "google-ranking-stay-informed-2026-11-24",
+   "kind": "policy",
+   "date": "2026-11-24",
+   "event": "Advance notice of ranking & policy changes",
+   "title": "How to stay informed on Google Search ranking updates",
+   "summary": "Google added a ranking section to Search Central explaining that it gives notice when an update introduces actionable policy requirements or may cause broad ranking shifts, and that it publishes pre-announcements, rollout start dates and completion notices on the Search Status Dashboard. For changes where UK users may see a significant ranking shift, Google says it gives advance notice in line with the CMA's fair ranking conduct requirements.",
+   "figures": [],
+   "quote": "We publish pre-announcements, rollout start dates, and completion notices on the Search Status Dashboard.",
+   "source": {
+    "name": "Google Search Central",
+    "url": "https://developers.google.com/search/docs/ranking/stay-informed"
+   },
+   "status": "verified",
+   "verified_note": "Checked against Google's official page on 2026-12-01",
+   "collected": "2026-12-01T13:46:09Z"
+  },
+  {
+   "id": "seroundtable-google-november-2026-core-update-done-42571",
+   "kind": "analysis",
+   "date": "2026-11-24",
+   "event": "November 2026 core update",
+   "title": "Google November 2026 core update has completed rolling out",
+   "summary": "Google's Search Status Dashboard logs the November 2026 core update from Nov 10, 10:06 AM PT to Nov 24, 6:03 AM PT (about 13 days 20 hours). Search Engine Roundtable said the impact was not really felt until around Nov 14.",
+   "figures": [
+    {
+     "label": "Logged rollout (Google Status Dashboard)",
+     "value": "13 d 20 h"
+    }
+   ],
+   "quote": "The rollout was complete as of November 24, 2026.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-november-2026-core-update-done-42571.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-01T13:46:09Z"
+  },
+  {
+   "id": "seroundtable-google-december-2026-core-update-42615",
+   "kind": "analysis",
+   "date": "2026-11-24",
+   "event": "December 2026 core update",
+   "title": "Google preannounces the December 2026 core update",
+   "summary": "Google preannounced on its Search Status Dashboard (Nov 24) a December 2026 core update focused on how its systems understand and rank relevant content, including longer and more complex questions, and on personalized results for people with personalization on; it applies to all locations and languages. Search Engine Roundtable reported a Google spokesperson said there is no start date yet and it is not imminent.",
+   "figures": [],
+   "quote": "Google has preannounced the December 2026 core update, which is new for Google.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-01T13:46:09Z"
+  },
+  {
+   "id": "seranking-x-november-core-volatility-2125929054817886251",
+   "kind": "impact",
+   "date": "2026-11-26",
+   "event": "November 2026 core update",
+   "title": "November core update: SE Ranking Volatility Index readout",
+   "summary": "SE Ranking's new Volatility Index (US desktop, top 10, 0–100 scale; a 10,000-keyword panel, different from its 100,000-keyword studies) peaked the day after launch, and long-tail keywords briefly became more volatile than short-tail. A no-update day on Oct 27 scored higher than the update's peak.",
+   "figures": [
+    {
+     "label": "Top-10 Volatility Index peak (Nov 11)",
+     "value": "75.9"
+    },
+    {
+     "label": "Index on Oct 27, no update running",
+     "value": "80.5"
+    },
+    {
+     "label": "Long-tail vs short-tail index, Nov 11",
+     "value": "76.2 vs 74.7"
+    }
+   ],
+   "quote": "The biggest jump came the day after launch: 75.9 on Nov 11.",
+   "source": {
+    "name": "SE Ranking on X",
+    "url": "https://x.com/SERanking/status/2125929054817886251"
+   },
+   "status": "pending",
+   "collected": "2026-12-01T13:46:09Z"
   }
  ]
 }
