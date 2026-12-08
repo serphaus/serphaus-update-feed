@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:46:09Z",
- "last_checked": "2026-12-07T13:44:52Z",
+ "updated": "2026-12-08T13:45:19Z",
+ "last_checked": "2026-12-08T13:45:19Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -403,6 +403,27 @@
    },
    "status": "pending",
    "collected": "2026-12-01T13:46:09Z"
+  },
+  {
+   "id": "seroundtable-google-december-2026-spam-update-42709",
+   "kind": "analysis",
+   "date": "2026-12-08",
+   "event": "December 2026 spam update",
+   "title": "Google releases the December 2026 spam update",
+   "summary": "Google's Search Status Dashboard logs the December 2026 spam update starting Dec 8, 12:29 AM PT, applying globally and to all languages; it was still rolling out at last check. Search Engine Roundtable called it the fifth spam update of 2026, noted Google's LinkedIn post said up to two weeks, and said Google had not preannounced it (only the December core update was).",
+   "figures": [
+    {
+     "label": "Google’s stated rollout estimate (Status Dashboard)",
+     "value": "up to 1 week"
+    }
+   ],
+   "quote": "Google did not preannounce this spam update, Google only preannounced the December core update.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-08T13:45:19Z"
   }
  ]
 }
