@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T13:45:19Z",
- "last_checked": "2026-12-09T13:44:34Z",
+ "updated": "2026-12-10T13:39:36Z",
+ "last_checked": "2026-12-10T13:39:36Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -424,6 +424,27 @@
    },
    "status": "pending",
    "collected": "2026-12-08T13:45:19Z"
+  },
+  {
+   "id": "seroundtable-google-december-2026-spam-update-done-42721",
+   "kind": "analysis",
+   "date": "2026-12-09",
+   "event": "December 2026 spam update",
+   "title": "Google December 2026 spam update has finished rolling out",
+   "summary": "Google's Search Status Dashboard logs the December 2026 spam update from Dec 8, 12:29 AM PT to Dec 9, 4:45 AM PT (about 28 hours). Search Engine Roundtable reported mixed anecdotal impact and said Google did not disclose what share of searches were affected.",
+   "figures": [
+    {
+     "label": "Logged rollout (Google Status Dashboard)",
+     "value": "28 h 16 m"
+    }
+   ],
+   "quote": "The rollout was complete as of December 9, 2026.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-10T13:39:36Z"
   }
  ]
 }
