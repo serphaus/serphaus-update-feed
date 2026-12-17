@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T13:39:36Z",
- "last_checked": "2026-12-16T13:39:21Z",
+ "updated": "2026-12-17T13:39:35Z",
+ "last_checked": "2026-12-17T13:39:35Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -445,6 +445,47 @@
    },
    "status": "pending",
    "collected": "2026-12-10T13:39:36Z"
+  },
+  {
+   "id": "ser-dec-2026-core-released-2026-12-16",
+   "kind": "analysis",
+   "date": "2026-12-16",
+   "event": "December 2026 core update",
+   "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+   "summary": "Google's Search Status Dashboard says the December 2026 core update was released on December 2, 2026, but Google didn't post that until December 16 at 8:35 AM US/Pacific. Google says the rollout may take up to 3 weeks and applies to all locations and languages. Barry Schwartz wrote it up for Search Engine Roundtable.",
+   "figures": [
+    {
+     "label": "Release date (Google Status Dashboard)",
+     "value": "2026-12-02"
+    },
+    {
+     "label": "Google's stated rollout estimate",
+     "value": "up to 3 weeks"
+    }
+   ],
+   "quote": "Released the December 2026 core update on December 2, 2026.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-17T13:39:35Z"
+  },
+  {
+   "id": "ser-jan-2027-core-preannounced-2026-12-16",
+   "kind": "analysis",
+   "date": "2026-12-16",
+   "event": "January 2027 core update",
+   "title": "Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+   "summary": "Google preannounced the January 2027 core update on its Search Status Dashboard on December 16 at 2:51 PM US/Pacific. Google says it is scheduled for January 2027, gave no specific date, and says it applies to all locations and languages. Barry Schwartz wrote it up for Search Engine Roundtable.",
+   "figures": [],
+   "quote": "Preannounced the January 2027 core update, which focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-17T13:39:35Z"
   }
  ]
 }
