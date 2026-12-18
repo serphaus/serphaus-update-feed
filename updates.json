@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:39:35Z",
- "last_checked": "2026-12-17T13:39:35Z",
+ "updated": "2026-12-18T13:39:28Z",
+ "last_checked": "2026-12-18T13:39:28Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -486,6 +486,35 @@
    },
    "status": "pending",
    "collected": "2026-12-17T13:39:35Z"
+  },
+  {
+   "id": "ser-dec-2026-core-done-2026-12-18",
+   "kind": "analysis",
+   "date": "2026-12-18",
+   "event": "December 2026 core update",
+   "title": "Google December 2026 Core Update Has Completed Rolling Out",
+   "summary": "Google's Search Status Dashboard marks the December 2026 core update complete as of December 18, 2026 at 2:10 AM US/Pacific. Google gave the release date as December 2 with no time. Barry Schwartz of Search Engine Roundtable says the rollout took 16 days and overlapped with the December 8–9 spam update.",
+   "figures": [
+    {
+     "label": "Release date (Google Status Dashboard)",
+     "value": "2026-12-02"
+    },
+    {
+     "label": "Completed (Google Status Dashboard, US/Pacific)",
+     "value": "2026-12-18 2:10 AM"
+    },
+    {
+     "label": "Rollout length (per Search Engine Roundtable)",
+     "value": "16 days"
+    }
+   ],
+   "quote": "The rollout took 16 days, but we don't know exactly what time it started on December 2nd because Google forgot to let us know it was rolling out until December 16th.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-18T13:39:28Z"
   }
  ]
 }
