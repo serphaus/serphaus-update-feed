@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T13:39:28Z",
- "last_checked": "2026-12-21T13:39:22Z",
+ "updated": "2026-12-22T13:39:42Z",
+ "last_checked": "2026-12-22T13:39:42Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -515,6 +515,22 @@
    },
    "status": "pending",
    "collected": "2026-12-18T13:39:28Z"
+  },
+  {
+   "id": "ser-holiday-updates-site-hits-2026-12-22",
+   "kind": "analysis",
+   "date": "2026-12-22",
+   "event": "December 2026 core and spam updates",
+   "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
+   "summary": "Barry Schwartz of Search Engine Roundtable gathered posts from X by site owners and SEOs who showed sharp Google traffic drops during the November 2026 core update, the December 2026 spam update and the December 2026 core update. These are individual reports from the people who posted them, not a measured industry study. Adam Nathan is quoted below.",
+   "figures": [],
+   "quote": "Some of our customers' sites went from hundreds of Google visits a day to zero this month.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-22T13:39:42Z"
   }
  ]
 }
