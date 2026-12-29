@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T13:39:42Z",
- "last_checked": "2026-12-28T13:39:17Z",
+ "updated": "2026-12-29T13:40:08Z",
+ "last_checked": "2026-12-29T13:40:08Z",
  "sources_checked": [
   "Google Search Central Blog",
   "Google Search documentation updates",
@@ -531,6 +531,67 @@
    },
    "status": "pending",
    "collected": "2026-12-22T13:39:42Z"
+  },
+  {
+   "id": "ser-2026-algorithm-updates-infographic-2026-12-28",
+   "kind": "analysis",
+   "date": "2026-12-28",
+   "event": "2026 confirmed Google updates (year in review)",
+   "title": "Google Algorithm Updates 2026 Infographic",
+   "summary": "Barry Schwartz of Search Engine Roundtable counts 10 confirmed Google Search ranking updates in 2026: four core updates, five spam updates and one Discover core update. He compares that with four in 2025, seven in 2024, nine in 2023 and ten in each of 2022 and 2021.",
+   "figures": [
+    {
+     "label": "Confirmed ranking updates in 2026 (per Search Engine Roundtable)",
+     "value": "10"
+    },
+    {
+     "label": "Core updates in 2026",
+     "value": "4"
+    },
+    {
+     "label": "Spam updates in 2026",
+     "value": "5"
+    },
+    {
+     "label": "Discover core updates in 2026",
+     "value": "1"
+    },
+    {
+     "label": "Confirmed updates in 2025",
+     "value": "4"
+    },
+    {
+     "label": "Confirmed updates in 2024",
+     "value": "7"
+    },
+    {
+     "label": "Confirmed updates in 2023",
+     "value": "9"
+    }
+   ],
+   "quote": "In 2026, Google rolled out 10 confirmed search ranking updates - four core updates, 5 spam updates, and a Discover core update.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-29T13:40:08Z"
+  },
+  {
+   "id": "ser-linkedin-company-pages-hit-2026-12-28",
+   "kind": "analysis",
+   "date": "2026-12-28",
+   "event": "November and December 2026 core updates",
+   "title": "LinkedIn Company Page Rankings Hit In Google Search",
+   "summary": "Glenn Gabe reported on X, citing Sistrix, Ahrefs and Semrush screenshots, that LinkedIn lost Google visibility during the November and December 2026 core updates, with its /company/ directory hit hardest. Barry Schwartz wrote it up for Search Engine Roundtable. Google has not commented on this, and the article gives no measured percentages.",
+   "figures": [],
+   "quote": "When checking what dropped, it looks like the /company/ directory dropped heavily.",
+   "source": {
+    "name": "Search Engine Roundtable",
+    "url": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html"
+   },
+   "status": "pending",
+   "collected": "2026-12-29T13:40:08Z"
   }
  ]
 }
